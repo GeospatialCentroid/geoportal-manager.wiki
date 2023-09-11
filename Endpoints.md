@@ -1,4 +1,4 @@
-#### Adding a new Endpoint
+#### Adding a new Endpoint (Harvester)
 If a new end_point type needs to be created, do the following
 1. Add a new End_Point_Type to 'geoportal_manager/resources/models.py' with a 2 character abbreviation and long name
 2. From the Terminal run

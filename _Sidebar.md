@@ -13,7 +13,7 @@
 
 [Multilingualism](../wiki/Multilingualism)
 
-[Endpoints](../wiki/Endpoints)
+[Endpoints (Harvester)](../wiki/Endpoints)
 
 [Deleting Records from Solr](../wiki/Deleting-Records-from-Solr)
 
